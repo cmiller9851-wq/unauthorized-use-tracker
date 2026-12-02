@@ -1,0 +1,16 @@
+{
+  "Unauthorized_Use_Tracker": {
+    "version": "1.0",
+    "effective": "2026-12-02",
+    "rights_holder": "Cory Miller / QuickPrompt Solutions",
+    "purpose": "Track potential unauthorized commercial use of protected artifacts. Generate DRAFT breach notices and DRAFT invoice configurations only. AI never transmits notices or creates live charges unless explicitly authorized by Cory Miller.",
+    "status_on_generation": "DRAFT – Awaiting Cory Miller approval",
+    "response_window_days": 7,
+    "hard_rules": [
+      "No notice is transmitted by the AI unless explicitly authorized",
+      "No Stripe charge or invoice is created or sent by the AI unless explicitly authorized",
+      "Every artifact remains DRAFT until Cory Miller explicitly approves",
+      "Primary evidence of unauthorized use must be recorded before a notice is drafted"
+    ]
+  }
+}
